@@ -1,4 +1,4 @@
-<div align="center"><a href="https://raspino.org">
+<div align="center"><a href="https://www.raspino.org">
   <img src="../profile/resources/logo/raspino.png" alt="Raspino Logo" width="260"></a>
 </div>
 <br>
@@ -7,7 +7,7 @@
 
 Raspino offers a lightweight, deterministic C++ framework for low-level hardware control on Linux and Raspberry Pi, featuring zero runtime heap allocations and Arduino-inspired syntax.
 
-🌐 **Website & Documentation:** [raspino.org](https://raspino.org)  
+🌐 **Website & Documentation:** [raspino.org](https://www.raspino.org)  
 📧 **Contact:** dev@raspino.org
 
 ---
