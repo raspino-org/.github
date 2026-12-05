@@ -7,7 +7,7 @@
 
 Raspino offers a lightweight, deterministic C++ framework for low-level hardware control on Linux and Raspberry Pi, featuring zero runtime heap allocations and Arduino-inspired syntax.
 
-🌐 **Website & Documentation:** [raspino.org](https://www.raspino.org)  
+🌐 **Website & Documentation:** [www.raspino.org](https://www.raspino.org)  
 📧 **Contact:** dev@raspino.org
 
 ---
